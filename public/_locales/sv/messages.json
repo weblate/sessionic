@@ -1,1 +1,302 @@
-{}
+{
+    "extDesc": {
+        "message": "Ett webbläsartillägg för att spara, hantera och återställa sessioner, fönster och flikar."
+    },
+    "generalPage": {
+        "message": "Allmänt"
+    },
+    "keyboardShortcutsPage": {
+        "message": "Kortkommandon"
+    },
+    "aboutPage": {
+        "message": "Om"
+    },
+    "aboutDonateHeading": {
+        "message": "Stöd projektet"
+    },
+    "labelWindow": {
+        "message": "Fönster"
+    },
+    "labelWindows": {
+        "message": "Fönster"
+    },
+    "labelPrivateWindow": {
+        "message": "Privat fönster"
+    },
+    "labelTab": {
+        "message": "Flik"
+    },
+    "labelTabs": {
+        "message": "Flikar"
+    },
+    "labelCurrentSession": {
+        "message": "Aktuell session"
+    },
+    "labelUnnamedSession": {
+        "message": "Namnlös session"
+    },
+    "labelSortDate": {
+        "message": "Datum"
+    },
+    "labelSortNewest": {
+        "message": "Nyast"
+    },
+    "labelSortOldest": {
+        "message": "Äldst"
+    },
+    "labelSortName": {
+        "message": "Namn"
+    },
+    "labelSortAZ": {
+        "message": "A–Ö"
+    },
+    "labelSortZA": {
+        "message": "Ö–A"
+    },
+    "labelTagsAll": {
+        "message": "Alla"
+    },
+    "labelYear": {
+        "message": "år"
+    },
+    "labelMonth": {
+        "message": "mån"
+    },
+    "labelDay": {
+        "message": "dag"
+    },
+    "labelHour": {
+        "message": "tim"
+    },
+    "labelMinute": {
+        "message": "min"
+    },
+    "labelJustNow": {
+        "message": "nyss"
+    },
+    "labelSavedAt": {
+        "message": "Sparad kl."
+    },
+    "labelSettings": {
+        "message": "Inställningar"
+    },
+    "labelDonate": {
+        "message": "Donera"
+    },
+    "labelFullView": {
+        "message": "Helvy"
+    },
+    "labelSearch": {
+        "message": "Sök"
+    },
+    "labelSearchPlaceholder": {
+        "message": "Sök efter sessions- eller fliknamn …"
+    },
+    "labelClear": {
+        "message": "Rensa"
+    },
+    "labelSave": {
+        "message": "Spara"
+    },
+    "labelCollapse": {
+        "message": "Fäll ihop"
+    },
+    "labelExpand": {
+        "message": "Fäll ut"
+    },
+    "labelRename": {
+        "message": "Byt namn"
+    },
+    "labelClose": {
+        "message": "Stäng"
+    },
+    "labelDelete": {
+        "message": "Ta bort"
+    },
+    "labelAddTag": {
+        "message": "Lägg till tagg"
+    },
+    "labelRemoveTag": {
+        "message": "Ta bort tagg"
+    },
+    "labelOpen": {
+        "message": "Öppna"
+    },
+    "tagsModalSelectTag": {
+        "message": "Välj en tagg"
+    },
+    "renameModalTitle": {
+        "message": "Byt namn på session"
+    },
+    "saveModalTitle": {
+        "message": "Spara session"
+    },
+    "inputModalPlaceholder": {
+        "message": "Ange sessionsnamn …"
+    },
+    "inputModalErrorLength": {
+        "message": "Sessionsnamnet måste vara mellan $1 och $2 tecken långt."
+    },
+    "inputModalErrorChar": {
+        "message": "Sessionsnamnet får inte innehålla tecknen '<' eller '>'."
+    },
+    "deleteModalTitle": {
+        "message": "Ta bort session"
+    },
+    "deleteModalContent": {
+        "message": "Vill du verkligen ta bort den här sessionen?"
+    },
+    "notifyLoadFail": {
+        "message": "Det gick inte att läsa in sessionerna"
+    },
+    "notifySaveSuccess": {
+        "message": "Sessionen sparades!"
+    },
+    "notifySaveFail": {
+        "message": "Det gick inte att spara sessionen"
+    },
+    "notifySaveFailEmpty": {
+        "message": "Det gick inte att spara en tom session"
+    },
+    "notifyUpdateSuccess": {
+        "message": "Sessionen uppdaterades!"
+    },
+    "notifyUpdateFail": {
+        "message": "Det gick inte att uppdatera sessionen"
+    },
+    "notifyDeleteSuccess": {
+        "message": "Sessionen togs bort!"
+    },
+    "notifyDeleteFail": {
+        "message": "Det gick inte att ta bort sessionen"
+    },
+    "notifyDeleteFailUndefined": {
+        "message": "Det gick inte att ta bort sessionen eftersom den inte finns"
+    },
+    "notifyDeleteAllSuccess": {
+        "message": "Alla sessioner togs bort!"
+    },
+    "notifyDeleteAllFail": {
+        "message": "Det gick inte att ta bort sessionerna"
+    },
+    "notifyDeleteAllFailUndefined": {
+        "message": "Det gick inte att ta bort sessionerna eftersom de inte finns"
+    },
+    "notifyExtUpdate": {
+        "message": "Sessionic uppdaterades till v$1!"
+    },
+    "settingsUserInterfaceHeading": {
+        "message": "Användargränssnitt"
+    },
+    "settingsPopupView": {
+        "message": "Popupvy"
+    },
+    "settingsDarkMode": {
+        "message": "Mörkt tema"
+    },
+    "settingsAutosaveHeading": {
+        "message": "Automatisk sparning"
+    },
+    "settingsAutosave": {
+        "message": "Spara sessioner automatiskt"
+    },
+    "settingsAutosaveMax": {
+        "message": "Max antal sparade sessioner (högst 15)"
+    },
+    "settingsAutosaveInterval": {
+        "message": "Sparintervall i minuter (minst 1 minut)"
+    },
+    "settingsExtensionActionsHeading": {
+        "message": "Tilläggsåtgärder"
+    },
+    "settingsURLFilterList": {
+        "message": "Lista över URL-filter"
+    },
+    "settingsURLFilterListPlaceholder": {
+        "message": "t.ex. spåra endast följande URL-mönster:\n*://*/*\nfile:///*/*\nftp://*/*\nchrome://*/*\nhttps://*.google.com/\nhttps://www.youtube.com/*\n"
+    },
+    "settingsLazyload": {
+        "message": "Läs in flikar vid behov"
+    },
+    "settingsResetAll": {
+        "message": "Återställ alla inställningar"
+    },
+    "settingsDoNotAskForSessionName": {
+        "message": "Fråga inte efter sessionsnamn vid sparning"
+    },
+    "settingsExcludePinnedTabs": {
+        "message": "Uteslut fästa flikar från sessionen"
+    },
+    "settingsSessionActionsHeading": {
+        "message": "Sessionsåtgärder"
+    },
+    "settingsTagsTag": {
+        "message": "Tagg"
+    },
+    "settingsTagsBackground": {
+        "message": "Bakgrund"
+    },
+    "settingsTagsText": {
+        "message": "Text"
+    },
+    "settingsTagsPreview": {
+        "message": "Förhandsvisning"
+    },
+    "settingsTagsAction": {
+        "message": "Åtgärd"
+    },
+    "settingsImportSessions": {
+        "message": "Importera sessioner"
+    },
+    "settingsExportSessions": {
+        "message": "Exportera sessioner"
+    },
+    "keyboardShortcutsHeading": {
+        "message": "Kortkommandon"
+    },
+    "shortcutCommandPalette": {
+        "message": "Öppna kommandopaletten"
+    },
+    "shortcutSaveCurrent": {
+        "message": "Spara aktuell session"
+    },
+    "shortcutRenameSelected": {
+        "message": "Byt namn på vald session"
+    },
+    "shortcutFocusSearch": {
+        "message": "Fokusera sökrutan"
+    },
+    "shortcutDisplayCurrent": {
+        "message": "Visa aktuell session"
+    },
+    "shortcutSelectPrevious": {
+        "message": "Välj föregående session"
+    },
+    "shortcutSelectNext": {
+        "message": "Välj nästa session"
+    },
+    "shortcutDeleteSelected": {
+        "message": "Ta bort vald session"
+    },
+    "tagPlaceholder": {
+        "message": "t.ex. Privat"
+    },
+    "settingsLazyloadDescription": {
+        "message": "Minska minnesanvändningen genom att vänta med att läsa in flikar tills de väljs"
+    },
+    "aboutTranslationsLabel": {
+        "message": "Översättningar"
+    },
+    "aboutChangelogLabel": {
+        "message": "Ändringslogg"
+    },
+    "aboutSourceCodeLabel": {
+        "message": "Källkod"
+    },
+    "aboutLicenseLabel": {
+        "message": "Licens AGPL v3"
+    },
+    "settingsExportSessionCompressed": {
+        "message": "Komprimera sessionsdata vid sparning"
+    }
+}
